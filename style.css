@@ -1,0 +1,58 @@
+body {
+  background: linear-gradient(
+    150deg,
+    #86a0cf,
+    rgb(57, 68, 117),
+    rgb(2, 28, 76)
+  );
+}
+.quadrado {
+  border-radius: 35px;
+  height: 280px;
+  margin: 0 auto;
+  width: 700px;
+  margin-top: 160px;
+  background-color: rgba(255, 255, 255, 0.96);
+  padding-top: 35px;
+}
+.subtitulo {
+  align-items: left;
+  justify-content: left;
+  display: flex;
+  padding-left: 15px;
+  color: #516278;
+}
+
+h1 {
+  margin-bottom: 10px;
+  align-items: left;
+  justify-content: left;
+  display: flex;
+  padding-left: 15px;
+}
+.controle {
+  align-items: left;
+  justify-content: left;
+  display: flex;
+  padding-left: 15px;
+}
+.resumo {
+  align-items: left;
+  justify-content: left;
+  display: flex;
+  margin-top: 20px;
+  background: #f8fafc;
+  border: 1px solid #939292;
+  border-radius: 15px;
+  padding: 8px;
+  height: 20px;
+  width: 260px;
+  margin-left: 15px;
+}
+buttom {
+  border-radius: 8px;
+  background: linear-gradient(135deg, #58598a, #4f69bc);
+  color: white;
+  height: 26px;
+  padding: 11px 10px;
+}
